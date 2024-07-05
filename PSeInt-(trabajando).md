@@ -7,7 +7,7 @@ Si bien, el pseudocódigo **no** es un **leguaje de programación** que podamos 
 
 
 
-## Descarga del software (Download)
+## Descarga del software
 ### PSeInt offline
 * Windows (computadora)
 * Móvil (celular)
